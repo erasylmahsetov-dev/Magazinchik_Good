@@ -546,26 +546,26 @@
     <div class="auth-card">
       <div class="auth-badge">5 «Е» класс · Вход</div>
       <h1>Портал класса</h1>
-      <p class="auth-sub">Выберите ученика, введите пароль и PIN-код.</p>
+      <p class="auth-sub">Выберите ученика из списка, введите пароль и 4-значный PIN-код.</p>
 
       <div id="auth-error" class="error-box hidden"></div>
 
       <form id="auth-form">
         <div class="field">
-          <label for="login-student">Ученик</label>
+          <label for="login-student">1. Выберите ученика</label>
           <select id="login-student" required></select>
         </div>
 
         <div class="field">
-          <label for="login-password">Пароль</label>
+          <label for="login-password">2. Пароль (Имя123, например: Yerasil123)</label>
           <div class="input-row">
-            <input type="password" id="login-password" placeholder="Например: Имя123" required />
+            <input type="password" id="login-password" placeholder="Имя123" required />
             <button type="button" class="eye-btn" onclick="toggleSecret('login-password')" title="Показать или скрыть пароль">👁</button>
           </div>
         </div>
 
         <div class="field">
-          <label id="pin-label" for="login-pin">Личный PIN-код (4 цифры)</label>
+          <label id="pin-label" for="login-pin">3. PIN-код (4 цифры)</label>
           <div class="input-row">
             <input type="password" id="login-pin" inputmode="numeric" maxlength="4" pattern="\d{4}" placeholder="0000" required />
             <button type="button" class="eye-btn" onclick="toggleSecret('login-pin')" title="Показать или скрыть PIN-код">👁</button>
@@ -707,19 +707,19 @@
     const DB_NODE = "portal_5e_shared";
 
     const STUDENTS = [
-      "Abatbayeva Umidz Davranbekovna",
+      "Abatbayeva Urmida Davranbekovna",
       "Abatova Ayziya Ikramovna",
       "Adaubayeva Shaxsanem Omirbekovna",
-      "Baxadirov Shaamir Islamovich",
-      "Baxtiyanov Emir Timurovich",
+      "Baxadirov Shaxmir Islomovich",
+      "Baxitjanov Emir Timurovich",
       "Djaksilikov Meyras Yerbolovich",
-      "Genjobayeva Dilnura Baxadirovna",
+      "Genjebayeva Dilnura Baxadirovna",
       "Geydarova Samaya Eldar Qizi",
-      "Janabayev Inlombek Saparbay Uli",
+      "Janabayev Islombek Saparbay Uli",
       "Joldasbayev Didar Meirbek Uli",
-      "Kazakbayeva Ayzora Ulugbekovna",
-      "Kenesbayev Berikxan Demirbek Uli",
-      "Kenesbayev Serikxan Demirbek Uli",
+      "Kazakbayeva Aysara Ulugbekovna",
+      "Kenesbayev Berikxan Damirbek Uli",
+      "Kenesbayev Serikxan Damirbek Uli",
       "Kuanishbayeva Hurliyman Renatovna",
       "Kurakbayeva Asemay Kayrat Qizi",
       "Mamutova Dilnura Alisher Qizi",
@@ -727,12 +727,12 @@
       "Popolyatova Viktoriya Konstantinovna",
       "Qoshkarova Dilnura Farxad Qizi",
       "Sabirbayev Jenisbek Polat Uli",
-      "Salamatova Rano Ulugbek Qizi",
-      "Sarsonbayev Rashit Samat Uli",
+      "Salamatova Barno Ulugbek Qizi",
+      "Sarsenbayev Rashit Samat Uli",
       "Sattarbergenova Jasmina Djaxangir Qizi",
       "Temirbayeva Jasmina Idirisovna",
-      "Tengefbayev Manas Jenisovich",
-      "Tureniyazov Miyirbek Baxtiyarovich",
+      "Tengelbayev Manas Jenisovich",
+      "Toreniyazov Miyirbek Baxtiyarovich",
       "Umarbayeva Asal Shuxrat Qizi",
       "Urazaliyeva Alina Ilxomovna",
       "Usengaliyeva Eleonora Azamatovna",
@@ -757,5 +757,4 @@
       { name: "Shamshetova Malika Sovetbaevna", subject: "Английский" },
       { name: "Tulamisheva Ulbosin Yuldashevna", subject: "Технология" },
       { name: "Userov Dosbergen Utepborgenovich", subject: "Музыка" },
-      { name: "Vayisov Muzaffar Avezbay O'G'Li", subject: "Физ-ра" },
-      { name: "Yakupova Gulzar 
+      { name: "Vayisov Muzaffar Avezbay O'G'Li
